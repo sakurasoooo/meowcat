@@ -1,5 +1,7 @@
 # Mewgenics Cat Editor & Save Modifier (meowcat / 喵星人猫咪修改器)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 A modern, comprehensive graphical cat editor, save modifier, and trainer for **Mewgenics** by Edmund McMillen & Tyler Glaiel. Built with CustomTkinter, reverse-engineered from the game engine and binary assets.
 
 一个专为《Mewgenics（喵星人）》打造的高颜值、全功能图形化猫咪属性修改器与存档管理器。基于游戏底层 C++ 引擎与 SQLite + LZ4 结构深度逆向构建。
